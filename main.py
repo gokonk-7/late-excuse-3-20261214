@@ -47,7 +47,13 @@ SCORES = [
 
 
 def score(index: int) -> float:
-    """Weighted rubric total for one candidate, 0..10."""
+    """Weighted rubric total for one candidate, 0..10.
+
+    The bus line scores 10.00: sendable as-is, funny on first read,
+    believable, and voiced by the two-stops confession. The fridge
+    shoe (9.40) and spare key (8.85) are close, but both need a
+    second of unpacking the winner does not.
+    """
     return sum(WEIGHTS[k] * v for k, v in SCORES[index].items())
 
 
